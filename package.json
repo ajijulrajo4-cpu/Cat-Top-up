@@ -1,12 +1,9 @@
 {
-  "name": "ff-topup",
+  "name": "cat-topup-website",
   "version": "1.0.0",
-  "description": "Free Fire Topup Website",
+  "private": true,
+  "description": "Responsive Cat Top Up storefront based on the supplied HTML and images",
   "main": "server.js",
-  "scripts": {
-    "start": "node server.js"
-  },
-  "engines": {
-    "node": ">=16.0.0"
-  }
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
 }
